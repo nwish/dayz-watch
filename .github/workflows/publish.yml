@@ -95,7 +95,7 @@ jobs:
 
       # Keep only three newest SHA-only versions; preserve releases and untagged manifests.
       - name: Prune old SHA-only image versions
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         env:
           GHCR_CLEANUP_PACKAGES: dayz-watch
         with:
